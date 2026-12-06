@@ -16,8 +16,8 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
-      - name: Extract Game
-               run: unzip -oq SHADOW-ZERO-ready-for-github.zip
+      - nam: Extract Game
+        run: unzip -oq SHADOW-ZERO-ready-for-github.zip
 
       - name: Setup Java
         uses: actions/setup-java@v4
